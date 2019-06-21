@@ -26,10 +26,10 @@ GET / StaticPagesController#root
 * DELETE /api/albums/:id - removes an album
 
 ### playlists
-GET /api/playlists - returns relevant playlists (filtered by data/params)
-GET /api/playlists/:id - returns playlists
-POST /api/playlists - creates a new playlist
-DELETE /api/playlists - deletes a new playlist
+* GET /api/playlists - returns relevant playlists (filtered by data/params)
+* GET /api/playlists/:id - returns playlists
+* POST /api/playlists - creates a new playlist
+* DELETE /api/playlists - deletes a new playlist
 
 ### users
 
@@ -39,11 +39,11 @@ DELETE /api/playlists - deletes a new playlist
 * DELETE /api/users/:user_id - remove a user
 
 ### follows
-POST /api/playlists/:playlist_id/follow - subscribe to a playlist
-DELETE /api/playlists/:playlist_id/follow - subscribe to a playlist
+* POST /api/playlists/:playlist_id/follow - subscribe to a playlist
+* DELETE /api/playlists/:playlist_id/follow - subscribe to a playlist
 
 ### friends
-POST /api/users/:user_id/friend - add a friend
-DELETE /api/users/:user_id/friend - remove a friend
+* POST /api/users/:user_id/friend - add a friend
+* DELETE /api/users/:user_id/friend - remove a friend
 
 Note: likes does not include a GET route because we will have these routes render the api/chirps/show.json.jbuilder view.
