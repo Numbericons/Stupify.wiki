@@ -6,13 +6,13 @@
 * Login as a user
 * Demo login bypassing account creation
 ### 3. Song/Playlist CRUD
-*Songs have CRUD methods while always belonging to an individual album
-*Users read songs through albums
+* Songs have CRUD methods while always belonging to an individual album
+* Users read songs through albums
 ### Search
-*Allows searching by album title and playlist name
+* Allows searching by album title and playlist name
 ### Continuous play while navigating site
-*Player stays at footer of site while navigating
+* Player stays at footer of site while navigating
 ### Following playlists/Friending users
-*Users can subscribe to playlists of their friends or ones created by Stupify
-*Users have a list of friends through the friends join table
+* Users can subscribe to playlists of their friends or ones created by Stupify
+* Users have a list of friends through the friends join table
 ### Production README
