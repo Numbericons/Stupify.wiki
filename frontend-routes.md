@@ -4,6 +4,7 @@ My components are organized as follows:
    * App
      *  NavBar
         * (main component goes here)
+        * Player
         * Footer
  
 The following routes, defined in App, will render components 
