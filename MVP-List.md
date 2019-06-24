@@ -19,3 +19,6 @@ _This project allows users to login and listen to songs from albums or playlists
 * Users can subscribe to playlists of their friends or ones created by Stupify
 * Users have a list of friends through the friends join table
 ### 7. Production README (07/03/2019, 1 day)
+### 8. Friending users *Bonus (07/04/2019, 1 day)
+* Users can subscribe to playlists of their friends or ones created by Stupify
+* Users have a list of friends through the friends join table
