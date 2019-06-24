@@ -11,25 +11,25 @@ The following routes, defined in App, will render components
 between NavBar and Footer.
 
 * `/`
-  * Splash Home
+  * `Splash Home`
 * `/login`
-  * SessionForm
+  * `SessionForm`
 * `/signup`
-  * SessionForm
+  * `SessionForm`
 * `/playlists`
-  * PlaylistIndex
-    * PlaylistIndexItem
+  * `PlaylistIndex`
+    * `PlaylistIndexItem`
 * `/playlists/new`
-  * PlaylistForm
+  * `PlaylistForm`
 * `/playlists/:playlistId`
-  * PlaylistShow
+  * `PlaylistShow`
 * `/playlists/:playlistId/edit`
-  * PlaylistForm
+  * `PlaylistForm`
 * `/albums`
-  * AlbumIndex
-    * AlbumIndexItem
+  * `AlbumIndex`
+    * `AlbumIndexItem`
 * `/albums/:albumId`
-  * AlbumShow
+  * `AlbumShow`
 * `/users/:userId`
-  * ProfileComponent
-  * Follow Users
+  * `ProfileComponent`
+  * `Follow Users`
