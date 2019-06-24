@@ -6,8 +6,8 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `title`           | string    | not null, indexed         |
-| `album_id`        | integer   | not null, indexed         |
-| `source`          | string    | not null                  |
+| `album_id`        | integer   | not null, indexed, foreign key |
+| `source`          | string    | not null, unique          |
 | `track_num`       | integer   | not null                  |         
 | `duration`        | integer   | not null                  |
 | `plays`           | integer   | not null                  |
@@ -23,7 +23,7 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `name`            | string    | not null, indexed         |
-| `artist_id`       | integer   | not null, indexed         |
+| `artist_id`       | integer   | not null, indexed, foreign key |
 | `year`            | integer   | not null                  |
 | `artwork_source`  | string    | not null                  |
 | `created_at`      | datetime  | not null                  |
@@ -50,7 +50,7 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `owner_id`        | integer   | not null, indexed         |
+| `owner_id`        | integer   | not null, indexed, foreign key |
 | `name`            | string    | not null, indexed         |         
 | `description`     | string    | not null                  |
 | `created_at`      | datetime  | not null                  |
@@ -65,8 +65,8 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `song_id`         | integer   | not null, indexed         |
-| `playlist_id`     | integer   | not null, indexed         |
+| `song_id`         | integer   | not null, indexed, foreign key |
+| `playlist_id`     | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
@@ -94,8 +94,8 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `user_id`         | integer   | not null, indexed         |
-| `playlist_id`     | integer   | not null, indexed         |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `playlist_id`     | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
@@ -107,8 +107,8 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `owner_id`        | integer   | not null, indexed         |
-| `friend_id`       | integer   | not null, indexed         |
+| `owner_id`        | integer   | not null, indexed, foreign key |
+| `friend_id`       | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
