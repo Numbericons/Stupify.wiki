@@ -1,6 +1,6 @@
 Welcome to Stupify!
 
-This project allows users to login, listen to songs from albums or playlists. The user can also create or subscribe to playlists of songs, and follow other users.
+This project allows users to login and listen to songs from albums or playlists. The user can also create or subscribe to playlists of songs, and follow other users.
 
 [Stupify Live](https://github.com/Numbericons/Stupify/wiki)
 
