@@ -7,27 +7,28 @@ My components are organized as follows:
         * Footer
  
 The following routes, defined in App, will render components 
-between NavBar and Footer. 
-
-/playlists/:playlistid
-/album/:albumid
+between NavBar and Footer.
 
 * /
-  * Splash
+  * Splash Home
 * /login
   * SessionForm
 * /signup
   * SessionForm
-* /home
-  * ChirpIndex
-    * ChirpIndexItem
+* /playlists
+  * PlaylistIndex
+    * PlaylistIndexItem
+* /playlists/new
+  * PlaylistForm
+* /playlists/:playlistId
+  * PlaylistShow
+* /playlists/:playlistId/edit
+  * PlaylistForm
+* /albums
+  * AlbumIndex
+    * AlbumIndexItem
+* /albums/:albumId
+  * AlbumShow
 * /users/:userId
   * ProfileComponent
-  * ChirpIndex
-    * ChirpIndexItem
-* /chirps/new
-  * ChirpForm
-* /chirps/:chirpId
-  * ChirpShow
-* /chirps/:chirpId/edit
-  * ChirpForm
+  * Follow Users
