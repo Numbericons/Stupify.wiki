@@ -10,25 +10,25 @@ My components are organized as follows:
 The following routes, defined in App, will render components 
 between NavBar and Footer.
 
-* /
+* `/`
   * Splash Home
-* /login
+* `/login`
   * SessionForm
-* /signup
+* `/signup`
   * SessionForm
-* /playlists
+* `/playlists`
   * PlaylistIndex
     * PlaylistIndexItem
-* /playlists/new
+* `/playlists/new`
   * PlaylistForm
-* /playlists/:playlistId
+* `/playlists/:playlistId`
   * PlaylistShow
-* /playlists/:playlistId/edit
+* `/playlists/:playlistId/edit`
   * PlaylistForm
-* /albums
+* `/albums`
   * AlbumIndex
     * AlbumIndexItem
-* /albums/:albumId
+* `/albums/:albumId`
   * AlbumShow
 * /users/:userId
   * ProfileComponent
