@@ -30,6 +30,6 @@ between NavBar and Footer.
     * AlbumIndexItem
 * `/albums/:albumId`
   * AlbumShow
-* /users/:userId
+* `/users/:userId`
   * ProfileComponent
   * Follow Users
