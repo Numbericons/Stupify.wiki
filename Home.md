@@ -2,7 +2,7 @@ Welcome to Stupify!
 
 "Stunning is one of the most useful spells in your arsenal. It's sort of a wizard's bread and butter, really."
 
-[Stupify Live](https://github.com/Numbericons/Stupify/wiki)
+[Stupify Live](https://stupify.herokuapp.com/#/signup)
 
 * [MVP list](https://github.com/Numbericons/Stupify/wiki/MVP-List)
 * [Schema](https://github.com/Numbericons/Stupify/wiki/schema)
