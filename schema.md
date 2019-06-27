@@ -7,7 +7,7 @@
 | `id`              | integer   | not null, primary key     |
 | `title`           | string    | not null, indexed         |
 | `album_id`        | integer   | not null, indexed, foreign key |
-| `source`          | string    | not null, unique          |
+| `song_url`        | string    | not null, unique          |
 | `track_num`       | integer   | not null                  |         
 | `duration`        | integer   | not null                  |
 | `plays`           | integer   | not null                  |
@@ -25,7 +25,7 @@
 | `name`            | string    | not null, indexed         |
 | `artist_id`       | integer   | not null, indexed, foreign key |
 | `year`            | integer   | not null                  |
-| `artwork_source`  | string    | not null                  |
+| `album_art_url`     | string    | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
