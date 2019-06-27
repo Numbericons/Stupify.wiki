@@ -25,7 +25,7 @@
 | `name`            | string    | not null, indexed         |
 | `artist_id`       | integer   | not null, indexed, foreign key |
 | `year`            | integer   | not null                  |
-| `album_art_url`     | string    | not null                  |
+| `cover_art_url`     | string    | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
