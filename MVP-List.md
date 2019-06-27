@@ -2,7 +2,7 @@
 
 _This project allows users to login and listen to songs from albums or playlists. The user can also create or subscribe to playlists of songs, and follow other users._
 
-### 1. Hosting on Heroku (07/03/2019)
+### 1. Hosting on Heroku (06/26/2019)
 
 ### 2. User authorization, user account creation, demo login (06/26/2019, 2 days)
 * Signup new users
