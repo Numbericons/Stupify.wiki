@@ -52,7 +52,6 @@
 | `id`              | integer   | not null, primary key     |
 | `owner_id`        | integer   | not null, indexed, foreign key |
 | `name`            | string    | not null, indexed         |         
-| `description`     | string    | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
