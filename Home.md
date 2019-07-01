@@ -9,3 +9,7 @@ Welcome to Stupify!
 * [Sample State](https://github.com/Numbericons/Stupify/wiki/sample-state)
 * [Frontend routes and components](https://github.com/Numbericons/Stupify/wiki/frontend-routes)
 * [Backend routes](https://github.com/Numbericons/Stupify/wiki/backend-routes)
+
+
+Credit to Font Awesome for use of icons in the player.
+https://fontawesome.com/license
