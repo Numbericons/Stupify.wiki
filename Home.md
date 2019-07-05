@@ -11,5 +11,5 @@ Welcome to Stupify!
 * [Backend routes](https://github.com/Numbericons/Stupify/wiki/backend-routes)
 
 
-Credit to Font Awesome for use of icons in the player.
+Credit to Font Awesome for use of icons in the player and sidebar.
 https://fontawesome.com/license
